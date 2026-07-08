@@ -3,29 +3,132 @@
 .dev-icons {
   padding-left: 0;
   list-style: none;
-  font-size: 3rem;
-  margin-bottom: 0px;
-  margin-top: 0px;
   text-align: center;
+  margin: 0;
 }
 
 .software-skill-inline {
   display: inline-block;
-  margin-right: 20px;
-  margin-bottom: 20px;
+  margin: 20px;
+  cursor: pointer;
 }
 
-.software-skill-inline > i {
+.software-skill-inline i {
+  font-size: 3.8rem;
   color: $subTitle;
+  transition: all .25s ease;
 }
 
-.software-skill-inline > i:hover {
-  color: $skillsColor;
-}
-.software-skill-inline > p {
+.software-skill-inline p {
+  margin-top: 10px;
+  font-size: 11px;
   color: $subTitle;
-  font-size: 10px;
+  transition: all .25s ease;
 }
-.software-skill-inline > i:hover ~ p {
-  color: $skillsColor;
+
+/* ==========================
+   Hover Animation
+========================== */
+
+.software-skill-inline:hover i{
+  transform:translateY(-8px) scale(1.15);
+}
+
+.software-skill-inline:hover p{
+  font-weight:600;
+}
+
+/* ==========================
+   HTML5
+========================== */
+
+.software-skill-inline.html5:hover i,
+.software-skill-inline.html5:hover p{
+  color:#E34F26;
+}
+
+/* CSS3 */
+
+.software-skill-inline.css3:hover i,
+.software-skill-inline.css3:hover p{
+  color:#1572B6;
+}
+
+/* Sass */
+
+.software-skill-inline.sass:hover i,
+.software-skill-inline.sass:hover p{
+  color:#CC6699;
+}
+
+/* JavaScript */
+
+.software-skill-inline.javascript:hover i,
+.software-skill-inline.javascript:hover p{
+  color:#F7DF1E;
+}
+
+/* React */
+
+.software-skill-inline.reactjs:hover i,
+.software-skill-inline.reactjs:hover p{
+  color:#61DAFB;
+}
+
+/* Node */
+
+.software-skill-inline.nodejs:hover i,
+.software-skill-inline.nodejs:hover p{
+  color:#339933;
+}
+
+/* Laravel */
+
+.software-skill-inline.laravel:hover i,
+.software-skill-inline.laravel:hover p{
+  color:#FF2D20;
+}
+
+/* PHP */
+
+.software-skill-inline.php:hover i,
+.software-skill-inline.php:hover p{
+  color:#777BB4;
+}
+
+/* Tailwind */
+
+.software-skill-inline.tailwind-css:hover i,
+.software-skill-inline.tailwind-css:hover p{
+  color:#06B6D4;
+}
+
+/* Git */
+
+.software-skill-inline.git:hover i,
+.software-skill-inline.git:hover p{
+  color:#F05032;
+}
+
+/* GitHub */
+
+.software-skill-inline.github:hover i,
+.software-skill-inline.github:hover p{
+  color:#181717;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width:768px){
+
+  .software-skill-inline{
+    margin:15px;
+  }
+
+  .software-skill-inline i{
+    font-size:3rem;
+  }
+
 }
